@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/behaviorshield-metaverse.svg" alt="BehaviorShield: an avatar protected by a shield in a VR metaverse" width="100%"/>
+  <img src="behaviorshield-metaverse.svg" alt="BehaviorShield: an avatar protected by a shield in a VR metaverse" width="100%"/>
 </p>
 
 # BehaviorShield
