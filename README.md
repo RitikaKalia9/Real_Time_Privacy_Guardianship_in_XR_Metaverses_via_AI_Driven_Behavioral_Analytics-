@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/behaviorshield-metaverse.svg" alt="BehaviorShield: an avatar protected by a shield in a VR metaverse" width="100%"/>
+</p>
+
 # BehaviorShield
 
 **Real-Time Privacy Guardianship in XR Metaverses via AI-Driven Behavioral Analytics**
@@ -205,5 +209,3 @@ no separate threat dataset is required.
 - Live deployment with streaming inference.
 - Federated learning for cross-platform generalization.
 - Transformer-based temporal models for longer-range dependencies.
-
-
